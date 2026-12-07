@@ -1,0 +1,55 @@
+@import "../styles/design-tokens.css";
+
+:root {
+  --font-system-fallback: ui-rounded, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --layout-space-1: 4px;
+  --layout-space-2: 8px;
+  --layout-space-3: 12px;
+  --layout-space-4: 16px;
+  --layout-space-5: 24px;
+  --layout-space-6: 32px;
+  --layout-space-7: 48px;
+  --layout-radius-sm: 8px;
+  --layout-radius-md: 14px;
+  --layout-radius-lg: 20px;
+  --layout-radius-pill: 9999px;
+  --layout-button-padding: 0.625rem 1.125rem;
+  --layout-button-radius: 0.5rem;
+  --layout-max-width: 1120px;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  min-height: 100%;
+  overflow-x: hidden;
+  background-color: var(--color-surface);
+  color: var(--color-on-surface);
+  font-family: var(--type-body-medium-font-family), var(--font-system-fallback);
+  font-size: var(--type-body-medium-font-size);
+  font-weight: var(--type-body-medium-font-weight);
+  font-style: var(--type-body-medium-font-style);
+  font-stretch: var(--type-body-medium-font-stretch);
+  line-height: var(--type-body-medium-line-height);
+  letter-spacing: var(--type-body-medium-letter-spacing);
+}
+
+button {
+  font-family: var(--type-label-large-font-family), var(--font-system-fallback);
+  font-size: var(--type-label-large-font-size);
+  font-weight: var(--type-label-large-font-weight);
+  font-style: var(--type-label-large-font-style);
+  font-stretch: var(--type-label-large-font-stretch);
+  line-height: var(--type-label-large-line-height);
+  letter-spacing: var(--type-label-large-letter-spacing);
+  text-decoration: var(--type-label-large-text-decoration);
+  text-transform: var(--type-label-large-text-case);
+}
