@@ -198,18 +198,18 @@
    * ------------------------------------------------------------------------ */
   --type-display-large-font-size: 57px;
   --type-display-large-text-decoration: none;
-  --type-display-large-font-family: "SF Pro Rounded";
+  --type-display-large-font-family: var(--font-dm-sans, "DM Sans");
   --type-display-large-font-weight: 600;
   --type-display-large-font-style: normal;
   --type-display-large-font-stretch: normal;
   --type-display-large-letter-spacing: -0.143px;
-  --type-display-large-line-height: 79.8px;
+  --type-display-large-line-height: 65px;
   --type-display-large-paragraph-indent: 0px;
   --type-display-large-paragraph-spacing: 0px;
   --type-display-large-text-case: none;
   --type-display-medium-font-size: 45px;
   --type-display-medium-text-decoration: none;
-  --type-display-medium-font-family: "SF Pro Rounded";
+  --type-display-medium-font-family: var(--font-dm-sans, "DM Sans");
   --type-display-medium-font-weight: 600;
   --type-display-medium-font-style: normal;
   --type-display-medium-font-stretch: normal;
@@ -220,7 +220,7 @@
   --type-display-medium-text-case: none;
   --type-display-small-font-size: 36px;
   --type-display-small-text-decoration: none;
-  --type-display-small-font-family: "SF Pro Rounded";
+  --type-display-small-font-family: var(--font-dm-sans, "DM Sans");
   --type-display-small-font-weight: 600;
   --type-display-small-font-style: normal;
   --type-display-small-font-stretch: normal;
@@ -231,7 +231,7 @@
   --type-display-small-text-case: none;
   --type-headline-large-font-size: 32px;
   --type-headline-large-text-decoration: none;
-  --type-headline-large-font-family: "SF Pro Rounded";
+  --type-headline-large-font-family: var(--font-dm-sans, "DM Sans");
   --type-headline-large-font-weight: 500;
   --type-headline-large-font-style: normal;
   --type-headline-large-font-stretch: normal;
@@ -242,7 +242,7 @@
   --type-headline-large-text-case: none;
   --type-headline-medium-font-size: 28px;
   --type-headline-medium-text-decoration: none;
-  --type-headline-medium-font-family: "SF Pro Rounded";
+  --type-headline-medium-font-family: var(--font-dm-sans, "DM Sans");
   --type-headline-medium-font-weight: 500;
   --type-headline-medium-font-style: normal;
   --type-headline-medium-font-stretch: normal;
@@ -253,7 +253,7 @@
   --type-headline-medium-text-case: none;
   --type-headline-small-font-size: 24px;
   --type-headline-small-text-decoration: none;
-  --type-headline-small-font-family: "SF Pro Rounded";
+  --type-headline-small-font-family: var(--font-dm-sans, "DM Sans");
   --type-headline-small-font-weight: 500;
   --type-headline-small-font-style: normal;
   --type-headline-small-font-stretch: normal;
@@ -264,7 +264,7 @@
   --type-headline-small-text-case: none;
   --type-title-large-font-size: 22px;
   --type-title-large-text-decoration: none;
-  --type-title-large-font-family: "SF Pro Rounded";
+  --type-title-large-font-family: var(--font-dm-sans, "DM Sans");
   --type-title-large-font-weight: 500;
   --type-title-large-font-style: normal;
   --type-title-large-font-stretch: normal;
@@ -275,7 +275,7 @@
   --type-title-large-text-case: none;
   --type-title-medium-font-size: 16px;
   --type-title-medium-text-decoration: none;
-  --type-title-medium-font-family: "SF Pro Rounded";
+  --type-title-medium-font-family: var(--font-dm-sans, "DM Sans");
   --type-title-medium-font-weight: 500;
   --type-title-medium-font-style: normal;
   --type-title-medium-font-stretch: normal;
@@ -286,7 +286,7 @@
   --type-title-medium-text-case: none;
   --type-title-small-font-size: 14px;
   --type-title-small-text-decoration: none;
-  --type-title-small-font-family: "SF Pro Rounded";
+  --type-title-small-font-family: var(--font-dm-sans, "DM Sans");
   --type-title-small-font-weight: 500;
   --type-title-small-font-style: normal;
   --type-title-small-font-stretch: normal;
@@ -297,7 +297,7 @@
   --type-title-small-text-case: none;
   --type-body-large-font-size: 16px;
   --type-body-large-text-decoration: none;
-  --type-body-large-font-family: "SF Pro Rounded";
+  --type-body-large-font-family: var(--font-dm-sans, "DM Sans");
   --type-body-large-font-weight: 500;
   --type-body-large-font-style: normal;
   --type-body-large-font-stretch: normal;
@@ -308,7 +308,7 @@
   --type-body-large-text-case: none;
   --type-body-medium-font-size: 14px;
   --type-body-medium-text-decoration: none;
-  --type-body-medium-font-family: "SF Pro Rounded";
+  --type-body-medium-font-family: var(--font-dm-sans, "DM Sans");
   --type-body-medium-font-weight: 500;
   --type-body-medium-font-style: normal;
   --type-body-medium-font-stretch: normal;
@@ -319,7 +319,7 @@
   --type-body-medium-text-case: none;
   --type-body-small-font-size: 12px;
   --type-body-small-text-decoration: none;
-  --type-body-small-font-family: "SF Pro Rounded";
+  --type-body-small-font-family: var(--font-dm-sans, "DM Sans");
   --type-body-small-font-weight: 500;
   --type-body-small-font-style: normal;
   --type-body-small-font-stretch: normal;
@@ -330,7 +330,7 @@
   --type-body-small-text-case: none;
   --type-label-large-font-size: 14px;
   --type-label-large-text-decoration: none;
-  --type-label-large-font-family: "SF Pro Rounded";
+  --type-label-large-font-family: var(--font-dm-sans, "DM Sans");
   --type-label-large-font-weight: 500;
   --type-label-large-font-style: normal;
   --type-label-large-font-stretch: normal;
@@ -341,7 +341,7 @@
   --type-label-large-text-case: none;
   --type-label-medium-font-size: 12px;
   --type-label-medium-text-decoration: none;
-  --type-label-medium-font-family: "SF Pro Rounded";
+  --type-label-medium-font-family: var(--font-dm-sans, "DM Sans");
   --type-label-medium-font-weight: 500;
   --type-label-medium-font-style: normal;
   --type-label-medium-font-stretch: normal;
@@ -352,7 +352,7 @@
   --type-label-medium-text-case: none;
   --type-label-small-font-size: 11px;
   --type-label-small-text-decoration: none;
-  --type-label-small-font-family: "SF Pro Rounded";
+  --type-label-small-font-family: var(--font-dm-sans, "DM Sans");
   --type-label-small-font-weight: 500;
   --type-label-small-font-style: normal;
   --type-label-small-font-stretch: normal;

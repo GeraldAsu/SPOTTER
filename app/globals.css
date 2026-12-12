@@ -15,6 +15,9 @@
   --layout-radius-pill: 9999px;
   --layout-button-padding: 0.625rem 1.125rem;
   --layout-button-radius: 0.5rem;
+  --layout-hero-width: 42rem;
+  --layout-hero-width-wide: 50rem;
+  --layout-lead-width: 38rem;
   --layout-max-width: 1120px;
 }
 

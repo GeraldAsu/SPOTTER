@@ -147,6 +147,22 @@
   line-height: var(--type-body-small-line-height);
 }
 
+.checkboxRow a {
+  color: var(--color-primary);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.checkboxRow a:hover {
+  color: var(--color-tertiary);
+}
+
+.checkboxRow a:focus-visible {
+  outline: 2px solid var(--color-primary);
+  outline-offset: 2px;
+  border-radius: 2px;
+}
+
 .submitButton {
   padding: var(--layout-button-padding);
   border: 0;

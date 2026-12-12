@@ -60,8 +60,9 @@ export default function ActivatePage() {
           <label className={styles.checkboxRow}>
             <input type="checkbox" name="privacyAccepted" />
             <span>
-              I have read the privacy notice describing what Spotter stores and
-              how long records are kept.
+              I have read the <Link href="/?view=privacy">Privacy Policy</Link>{" "}
+              describing what Spotter stores and how long records are kept, and
+              I accept the <Link href="/?view=terms">Terms of Service</Link>.
             </span>
           </label>
 

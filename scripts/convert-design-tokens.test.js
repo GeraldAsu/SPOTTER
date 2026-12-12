@@ -89,7 +89,10 @@ describe("convertDesignTokensToCss", () => {
     assert.match(css, /--color-primary: var\(--_primitive-primary-40\);/);
     assert.match(css, /--color-on-primary: var\(--_primitive-primary-100\);/);
     assert.match(css, /--effect-soft-shadow: 1\.5px 6px 30px 0px #1239ba1f;/);
-    assert.match(css, /--type-body-medium-font-family: "SF Pro Rounded";/);
+    assert.match(
+      css,
+      /--type-body-medium-font-family: var\(--font-sf-pro-rounded, "SF Pro Rounded"\);/
+    );
     assert.match(css, /--type-body-medium-font-size: 14px;/);
     assert.match(css, /--type-body-medium-font-weight: 500;/);
     assert.match(css, /--type-body-medium-letter-spacing: -0\.14px;/);
@@ -140,6 +143,14 @@ describe("convertDesignTokensToCss", () => {
     assert.equal(variables.colorRoles.length, 49);
     assert.equal(variables.effects.length, 3);
     assert.equal(variables.typography.length, 165);
+
+    const fontFamilies = variables.typography.filter((token) =>
+      token.name.endsWith("-font-family")
+    );
+    assert.equal(fontFamilies.length, 15);
+    for (const token of fontFamilies) {
+      assert.equal(token.value, 'var(--font-dm-sans, "DM Sans")');
+    }
 
     for (const primitive of variables.primitives) {
       assert.ok(

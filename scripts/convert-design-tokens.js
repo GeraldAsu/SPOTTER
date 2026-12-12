@@ -118,16 +118,24 @@ function formatDimensionValue(rawValue) {
 }
 
 /**
- * Formats a string token value for CSS output (quotes multi-word font families).
+ * Formats a string token value for CSS output.
+ * Font families are mapped to a `--font-<family>` custom property with the
+ * literal family as a fallback, so `next/font` can supply the loaded face.
  * @param {string} propName
  * @param {string} rawValue
  * @returns {string}
  */
 function formatStringValue(propName, rawValue) {
   const value = String(rawValue).trim();
-  if (propName === "fontFamily" && /\s/.test(value) && !/^["'].*["']$/.test(value)) {
-    return `"${value.replace(/"/g, '\\"')}"`;
+
+  if (propName === "fontFamily" && !value.startsWith("var(") && !value.includes(",")) {
+    const familyName = value.replace(/^["']|["']$/g, "").trim();
+    const cssFamily = /\s/.test(familyName)
+      ? `"${familyName.replace(/"/g, '\\"')}"`
+      : familyName;
+    return `var(--font-${toKebabCase(familyName)}, ${cssFamily})`;
   }
+
   return value;
 }
 

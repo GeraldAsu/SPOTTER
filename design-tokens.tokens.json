@@ -2592,7 +2592,7 @@
       },
       "fontFamily": {
         "type": "string",
-        "value": "SF Pro Rounded"
+        "value": "DM Sans"
       },
       "fontWeight": {
         "type": "number",
@@ -2612,7 +2612,7 @@
       },
       "lineHeight": {
         "type": "dimension",
-        "value": 79.8
+        "value": 65
       },
       "paragraphIndent": {
         "type": "dimension",
@@ -2638,7 +2638,7 @@
       },
       "fontFamily": {
         "type": "string",
-        "value": "SF Pro Rounded"
+        "value": "DM Sans"
       },
       "fontWeight": {
         "type": "number",
@@ -2684,7 +2684,7 @@
       },
       "fontFamily": {
         "type": "string",
-        "value": "SF Pro Rounded"
+        "value": "DM Sans"
       },
       "fontWeight": {
         "type": "number",
@@ -2730,7 +2730,7 @@
       },
       "fontFamily": {
         "type": "string",
-        "value": "SF Pro Rounded"
+        "value": "DM Sans"
       },
       "fontWeight": {
         "type": "number",
@@ -2776,7 +2776,7 @@
       },
       "fontFamily": {
         "type": "string",
-        "value": "SF Pro Rounded"
+        "value": "DM Sans"
       },
       "fontWeight": {
         "type": "number",
@@ -2822,7 +2822,7 @@
       },
       "fontFamily": {
         "type": "string",
-        "value": "SF Pro Rounded"
+        "value": "DM Sans"
       },
       "fontWeight": {
         "type": "number",
@@ -2868,7 +2868,7 @@
       },
       "fontFamily": {
         "type": "string",
-        "value": "SF Pro Rounded"
+        "value": "DM Sans"
       },
       "fontWeight": {
         "type": "number",
@@ -2914,7 +2914,7 @@
       },
       "fontFamily": {
         "type": "string",
-        "value": "SF Pro Rounded"
+        "value": "DM Sans"
       },
       "fontWeight": {
         "type": "number",
@@ -2960,7 +2960,7 @@
       },
       "fontFamily": {
         "type": "string",
-        "value": "SF Pro Rounded"
+        "value": "DM Sans"
       },
       "fontWeight": {
         "type": "number",
@@ -3006,7 +3006,7 @@
       },
       "fontFamily": {
         "type": "string",
-        "value": "SF Pro Rounded"
+        "value": "DM Sans"
       },
       "fontWeight": {
         "type": "number",
@@ -3052,7 +3052,7 @@
       },
       "fontFamily": {
         "type": "string",
-        "value": "SF Pro Rounded"
+        "value": "DM Sans"
       },
       "fontWeight": {
         "type": "number",
@@ -3098,7 +3098,7 @@
       },
       "fontFamily": {
         "type": "string",
-        "value": "SF Pro Rounded"
+        "value": "DM Sans"
       },
       "fontWeight": {
         "type": "number",
@@ -3144,7 +3144,7 @@
       },
       "fontFamily": {
         "type": "string",
-        "value": "SF Pro Rounded"
+        "value": "DM Sans"
       },
       "fontWeight": {
         "type": "number",
@@ -3190,7 +3190,7 @@
       },
       "fontFamily": {
         "type": "string",
-        "value": "SF Pro Rounded"
+        "value": "DM Sans"
       },
       "fontWeight": {
         "type": "number",
@@ -3236,7 +3236,7 @@
       },
       "fontFamily": {
         "type": "string",
-        "value": "SF Pro Rounded"
+        "value": "DM Sans"
       },
       "fontWeight": {
         "type": "number",

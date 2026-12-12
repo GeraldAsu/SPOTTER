@@ -24,6 +24,12 @@ describe("ActivatePage", () => {
     expect(screen.getByLabelText("Choose a 4-digit PIN")).toBeTruthy();
     expect(screen.getByRole("checkbox")).toBeTruthy();
     expect(
+      screen.getByRole("link", { name: "Privacy Policy" }).getAttribute("href")
+    ).toBe("/?view=privacy");
+    expect(
+      screen.getByRole("link", { name: "Terms of Service" }).getAttribute("href")
+    ).toBe("/?view=terms");
+    expect(
       screen.getByText(/Ask at the front desk or message the desk officer on WhatsApp/i)
     ).toBeTruthy();
   });
